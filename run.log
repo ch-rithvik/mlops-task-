@@ -1,0 +1,25 @@
+2026-02-27 09:01:15,330 INFO Job started
+2026-02-27 09:01:15,330 INFO Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-02-27 09:01:15,358 INFO Rows loaded: 10000
+2026-02-27 09:01:15,362 INFO Signal computation completed
+2026-02-27 09:01:15,362 INFO Metrics written: {'version': 'v1', 'rows_processed': 9996, 'metric': 'signal_rate', 'value': 0.49909963985594236, 'latency_ms': 32, 'seed': 42, 'status': 'success'}
+2026-02-27 09:04:03,640 INFO Job started
+2026-02-27 09:04:03,641 INFO Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-02-27 09:04:03,668 INFO Rows loaded: 10000
+2026-02-27 09:04:03,672 INFO Signal computation completed
+2026-02-27 09:04:03,673 INFO Metrics written: {'version': 'v1', 'rows_processed': 9996, 'metric': 'signal_rate', 'value': 0.49909963985594236, 'latency_ms': 33, 'seed': 42, 'status': 'success'}
+2026-02-27 09:06:08,670 INFO Job started
+2026-02-27 09:06:08,671 INFO Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-02-27 09:06:08,700 INFO Rows loaded: 10000
+2026-02-27 09:06:08,704 INFO Signal computation completed
+2026-02-27 09:06:08,704 INFO Metrics written: {'version': 'v1', 'rows_processed': 9996, 'metric': 'signal_rate', 'value': 0.49909963985594236, 'latency_ms': 34, 'seed': 42, 'status': 'success'}
+2026-02-27 09:11:04,101 INFO Job started
+2026-02-27 09:11:04,102 INFO Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-02-27 09:11:04,132 INFO Rows loaded: 10000
+2026-02-27 09:11:04,136 INFO Signal computation completed
+2026-02-27 09:11:04,137 INFO Metrics written: {'version': 'v1', 'rows_processed': 9996, 'metric': 'signal_rate', 'value': 0.49909963985594236, 'latency_ms': 35, 'seed': 42, 'status': 'success'}
+2026-02-27 09:24:40,691 INFO Job started
+2026-02-27 09:24:40,692 INFO Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-02-27 09:24:40,721 INFO Rows loaded: 10000
+2026-02-27 09:24:40,725 INFO Signal computation completed
+2026-02-27 09:24:40,726 INFO Metrics written: {'version': 'v1', 'rows_processed': 9996, 'metric': 'signal_rate', 'value': 0.49909963985594236, 'latency_ms': 35, 'seed': 42, 'status': 'success'}
